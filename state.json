@@ -2,9 +2,7 @@
  "https://rooms.kcls.org|MOHAI": [
   "2026-12-11"
  ],
- "https://rooms.kcls.org|Museum of Flight": [
-  "2026-12-11"
- ],
+ "https://rooms.kcls.org|Museum of Flight": [],
  "https://rooms.kcls.org|Northwest African American Museum": [
   "2026-11-28",
   "2026-11-29",
@@ -34,13 +32,13 @@
  "https://spl.libcal.com|MOHAI": [],
  "https://spl.libcal.com|Museum of Flight": [],
  "https://spl.libcal.com|National Nordic Museum": [
+  "2026-11-29",
   "2026-12-18",
   "2026-12-26",
   "2026-12-27"
  ],
  "https://spl.libcal.com|Northwest African American Museum": [
   "2026-11-28",
-  "2026-11-29",
   "2026-12-04",
   "2026-12-05",
   "2026-12-06",
