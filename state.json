@@ -10,7 +10,9 @@
   "2026-12-13"
  ],
  "https://rooms.kcls.org|Woodland Park Zoo": [],
- "https://spl.libcal.com|Burke Museum": [],
+ "https://spl.libcal.com|Burke Museum": [
+  "2026-12-11"
+ ],
  "https://spl.libcal.com|Center for Wooden Boats": [],
  "https://spl.libcal.com|Henry Art Gallery": [
   "2026-12-04",
@@ -32,7 +34,6 @@
  "https://spl.libcal.com|Museum of Flight": [],
  "https://spl.libcal.com|National Nordic Museum": [
   "2026-12-18",
-  "2026-12-26",
   "2026-12-27",
   "2027-01-02",
   "2027-01-03"
