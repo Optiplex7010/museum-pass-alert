@@ -8,8 +8,12 @@
   "2026-12-19",
   "2026-12-20"
  ],
- "https://rooms.kcls.org|Woodland Park Zoo": [],
- "https://spl.libcal.com|Burke Museum": [],
+ "https://rooms.kcls.org|Woodland Park Zoo": [
+  "2026-12-12"
+ ],
+ "https://spl.libcal.com|Burke Museum": [
+  "2026-12-12"
+ ],
  "https://spl.libcal.com|Center for Wooden Boats": [],
  "https://spl.libcal.com|Henry Art Gallery": [
   "2026-12-12",
@@ -52,5 +56,7 @@
  ],
  "https://spl.libcal.com|Seattle Japanese Garden": [],
  "https://spl.libcal.com|Volunteer Park Conservatory": [],
- "https://spl.libcal.com|Woodland Park Zoo": []
+ "https://spl.libcal.com|Woodland Park Zoo": [
+  "2026-12-12"
+ ]
 }
