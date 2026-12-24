@@ -6,8 +6,7 @@
  ],
  "https://rooms.kcls.org|Woodland Park Zoo": [],
  "https://spl.libcal.com|Burke Museum": [
-  "2027-01-23",
-  "2027-01-24"
+  "2027-01-23"
  ],
  "https://spl.libcal.com|Center for Wooden Boats": [],
  "https://spl.libcal.com|Henry Art Gallery": [
@@ -56,5 +55,7 @@
  "https://spl.libcal.com|Volunteer Park Conservatory": [
   "2027-01-24"
  ],
- "https://spl.libcal.com|Woodland Park Zoo": []
+ "https://spl.libcal.com|Woodland Park Zoo": [
+  "2027-01-10"
+ ]
 }
