@@ -1,16 +1,11 @@
 {
- "https://rooms.kcls.org|MOHAI": [
-  "2026-12-26"
- ],
+ "https://rooms.kcls.org|MOHAI": [],
  "https://rooms.kcls.org|Museum of Flight": [],
  "https://rooms.kcls.org|Northwest African American Museum": [],
- "https://rooms.kcls.org|Woodland Park Zoo": [
-  "2026-12-26"
- ],
+ "https://rooms.kcls.org|Woodland Park Zoo": [],
  "https://spl.libcal.com|Burke Museum": [],
  "https://spl.libcal.com|Center for Wooden Boats": [],
  "https://spl.libcal.com|Henry Art Gallery": [
-  "2026-12-26",
   "2026-12-27",
   "2027-01-03",
   "2027-01-08",
@@ -32,7 +27,6 @@
   "2027-01-24"
  ],
  "https://spl.libcal.com|Northwest African American Museum": [
-  "2026-12-26",
   "2026-12-27",
   "2027-01-02",
   "2027-01-03",
