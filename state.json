@@ -1,11 +1,12 @@
 {
  "https://rooms.kcls.org|MOHAI": [],
- "https://rooms.kcls.org|Museum of Flight": [],
+ "https://rooms.kcls.org|Museum of Flight": [
+  "2027-01-01"
+ ],
  "https://rooms.kcls.org|Northwest African American Museum": [],
  "https://rooms.kcls.org|Woodland Park Zoo": [],
  "https://spl.libcal.com|Burke Museum": [
-  "2027-01-29",
-  "2027-01-30"
+  "2027-01-29"
  ],
  "https://spl.libcal.com|Center for Wooden Boats": [],
  "https://spl.libcal.com|Henry Art Gallery": [
@@ -22,12 +23,8 @@
   "2027-01-30"
  ],
  "https://spl.libcal.com|Holocaust Center for Humanity": [],
- "https://spl.libcal.com|MOHAI": [
-  "2027-01-30"
- ],
- "https://spl.libcal.com|Museum of Flight": [
-  "2027-01-30"
- ],
+ "https://spl.libcal.com|MOHAI": [],
+ "https://spl.libcal.com|Museum of Flight": [],
  "https://spl.libcal.com|National Nordic Museum": [
   "2027-01-15",
   "2027-01-22",
@@ -49,9 +46,7 @@
   "2027-01-29",
   "2027-01-30"
  ],
- "https://spl.libcal.com|Pacific Science Center": [
-  "2027-01-30"
- ],
+ "https://spl.libcal.com|Pacific Science Center": [],
  "https://spl.libcal.com|Seattle Japanese Garden": [],
  "https://spl.libcal.com|Volunteer Park Conservatory": [
   "2027-01-30"
